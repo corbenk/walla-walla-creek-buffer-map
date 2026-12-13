@@ -1,5 +1,5 @@
 {
- "version": "2026-11-22.3",
+ "version": "2026-12-12.1",
  "schedule_source": {
   "label": "RCW 36.70A.130(5)",
   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=36.70A.130",
@@ -1129,9 +1129,9 @@
     {
      "name": "City of Walla Walla",
      "status": "draft",
-     "summary": "Draft raises most creek buffers from 35 ft (50 on Yellowhawk) to 100 ft plus a 15-ft setback. After an Oct 14 hearing, Council asked staff for options. On Nov 18 it heard the City’s consultant and took no action.",
-     "riparian": "Flat 100 ft on every creek it covers (Mill Creek under shoreline rules)",
-     "next": "Staff said a revised ordinance will likely come back at the Dec 16, 2026 Council meeting",
+     "summary": "Two versions of the creek ordinance are on the Dec 16 agenda. Both raise most creek buffers from 35 ft (50 on Yellowhawk) to 100 ft; the original also raises the building setback to 15 ft, while staff’s recommended alternative keeps 5 ft and leaves out land across a street or alley.",
+     "riparian": "100 ft on every creek in both versions (Mill Creek under shoreline rules)",
+     "next": "Council is to consider adopting one of two versions at its Dec 16, 2026 meeting; work session Dec 14",
      "next_date": "2026-12-16",
      "links": [
       {
@@ -1139,19 +1139,27 @@
        "url": "/"
       },
       {
+       "label": "Dec 16 agenda item",
+       "url": "https://agendas.ci.walla-walla.wa.us/agenda_publish.cfm?id=&mt=ALL&get_month=12&get_year=2026&dsp=agm&seq=6132&rev=0&ag=4788&ln=49868"
+      },
+      {
        "label": "City CAO page",
        "url": "https://www.wallawallawa.gov/government/community-development/long-range-planning/critical-areas-ordinance"
       }
      ],
-     "checked": "2026-11-22",
+     "checked": "2026-12-12",
      "facts": [
       "F-019",
       "F-020",
-      "F-023",
-      "F-136",
-      "F-138",
-      "F-168",
-      "F-206"
+      "F-290",
+      "F-291",
+      "F-292",
+      "F-293",
+      "F-294",
+      "F-295",
+      "F-433",
+      "F-434",
+      "F-437"
      ]
     },
     {

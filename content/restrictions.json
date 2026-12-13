@@ -1,14 +1,14 @@
 {
-  "version": "2026-11-22.3",
-  "status": "2026-11-22: updated after the Nov 18 Council meeting (no action; revised ordinance likely Dec 16; F-244 to F-262). 2026-11-03: pool, driveway, neighbor’s creek and disaster wording added from the same draft text and unamended WWMC 21.04.620 (F-103, F-212). DRAFT — reviewed by Legal Lead 2026-10-10 against the City's Oct 9, 2026 draft amendments table (pp. 5, 11–13, 17, 19, 38–44, 47), the City CAO webpage, WWMC 20.212, the Facet July 1, 2026 memo, and the PC Sept 14 minutes. Every number traces to research/FACTS.md.",
+  "version": "2026-12-12.1",
+  "status": "2026-12-12: updated for the Dec 16 agenda (Ordinance 2026-34, two versions; staff recommends the alternative; F-290 to F-309, F-433 to F-437). 2026-11-22: updated after the Nov 18 Council meeting (no action; F-244 to F-262). 2026-11-03: pool, driveway, neighbor’s creek and disaster wording added from the same draft text and unamended WWMC 21.04.620 (F-103, F-212). DRAFT — reviewed by Legal Lead 2026-10-10 against the City's Oct 9, 2026 draft amendments table (pp. 5, 11–13, 17, 19, 38–44, 47), the City CAO webpage, WWMC 20.212, the Facet July 1, 2026 memo, and the PC Sept 14 minutes. Every number traces to research/FACTS.md.",
   "disclaimer": "This map is a community awareness tool, not an official determination. Stream lines and the 100-foot band come from the City of Walla Walla's own public GIS layers (published Oct 6, 2026), measured from stream centerlines. The proposed ordinance measures buffers from the ordinary high water mark, top of bank, or channel migration zone, whichever is greater, so the regulated area may be larger than shown. The map on the City's own Critical Areas page notes that it shows buffers \"in some areas where no buffer is required.\" Only the City can determine whether a specific property is subject to critical-areas rules. Nothing here is legal advice. Confirm with City of Walla Walla Development Services (509-524-4710, permits@wallawallawa.gov) or a land-use attorney before you buy, sell, build, or decide anything about your property.",
   "inside": {
     "headline": "This point is inside the proposed 100-foot stream buffer as mapped.",
-    "summary": "Under the draft Critical Areas Ordinance before City Council (heard Oct 14, 2026; no vote yet; staff said a revised ordinance will likely come back Dec 16), the minimum buffer on every named creek in the city goes from 35 feet (50 on Yellowhawk) to 100 feet, plus a new 15-foot building setback beyond the buffer, up from 5 feet. Inside the band, the draft's general rule is that all structures and activities must be located outside the buffer unless an exception applies. Existing homes stay; the rules bite when you build, expand, or rebuild.",
+    "summary": "Two versions of the Critical Areas Ordinance are on the City Council’s Dec 16, 2026 agenda. Both raise the minimum buffer on every named creek in the city from 35 feet (50 on Yellowhawk) to 100 feet. The original version also raises the building setback beyond it from 5 to 15 feet; staff’s recommended alternative keeps 5 feet. If a public street or alley lies between your lot and the creek, staff’s alternative would leave that part out; this map does not show that yet. Inside the band, the general rule is that structures and activities must be located outside it unless an exception applies. Existing homes stay; the rules bite when you build, expand, or rebuild.",
     "items": [
       {
         "q": "Can my existing house stay?",
-        "a": "Yes. Legally built homes and structures continue as nonconforming structures under city code chapter 20.212, which the draft leaves in place. Nothing requires you to move, remove, or plant anything on day one. The new rules apply when you apply for a permit to build, expand, or rebuild. The City's page says the update takes effect Dec 31, 2026. On Oct 14 staff raised another idea: adopt it, but set the 100-foot buffer to take effect Dec 31, 2027, with applications filed before then reviewed under today's buffers. Council has not decided.",
+        "a": "Yes. Both versions say the chapter “does not apply to lawful uses or legal nonconforming uses existing at the time of adoption.” Staff’s alternative adds that lawful uses “shall not be considered nonconforming situations … unless they are extended, enlarged, or changed”; the original version has the first sentence only. Nothing requires you to move, remove, or plant anything on day one. The new rules apply when you apply for a permit to build, expand, or rebuild. Both versions say they take effect Dec 31, 2027.",
         "basis": "draft"
       },
       {
@@ -18,12 +18,12 @@
       },
       {
         "q": "Can I add on, or build a shop, shed, ADU, pool, driveway or new patio inside the band?",
-        "a": "The draft says new structures must be outside the buffer and the 15-foot setback, and it has no rule for additions to homes already inside the band. Existing city code (20.212) lets a nonconforming building extend along its existing line but not closer to the stream. Whether a landward addition or ADU on a house inside the band will be allowed, or will need a critical-areas report and a buffer reduction (averaging stops at 75 feet at its narrowest point on a 100-foot buffer, and the Oct 9 draft deletes the old reduction-with-planting option; a separate rule lets the director exclude buffer areas cut off by pavement or buildings) or a reasonable-use exception, has not been answered in writing. A new patio or uncovered deck is allowed in the 15-foot setback but not in the buffer. The draft does not name pools; it keeps \"buildings and other structures\" outside the buffer and the setback, so ask the City whether yours counts. A new driveway is not named either; existing code 21.04.620, which the draft leaves in place, says private access crossings of a stream buffer \"may be permitted\" when its criteria are met.",
+        "a": "Both versions say new structures must be outside the 100 feet and the building setback beyond it (15 feet in the original version, 5 feet in staff’s alternative). Neither names additions, garages or ADUs; staff’s alternative says lawful uses come under the chapter if they are “extended, enlarged, or changed.” Existing city code (20.212) lets a nonconforming building extend along its existing line but not closer to the stream. Whether a landward addition or ADU on a house inside the band will be allowed, or will need a critical-areas report and a buffer reduction (averaging stops at 75 feet at its narrowest point on a 100-foot buffer, and both versions delete the old reduction-with-planting option; a separate rule lets the director exclude buffer areas cut off by pavement or buildings) or a reasonable-use exception, has not been answered in writing. A new patio or uncovered deck is allowed in the building setback but not in the buffer. The draft does not name pools; it keeps \"buildings and other structures\" outside the buffer and the setback, so ask the City whether yours counts. A new driveway is not named either; existing code 21.04.620, which the draft leaves in place, says private access crossings of a stream buffer \"may be permitted\" when its criteria are met.",
         "basis": "unknown"
       },
       {
         "q": "If my house burns down or a disaster destroys it, can I rebuild?",
-        "a": "Yes, if you apply within six months. The critical areas chapter already allows rebuilding an accidentally damaged nonconforming structure, as long as it is not expanded or rebuilt for a new use and the permit application is made within six months of the damage (21.04.085(B)(4), which the draft leaves in place). City code 20.212 sets the same six-month window, and under it reconstruction costing more than 25% of replacement value also needs a conditional-use permit. Miss the window and the structure loses its grandfathered status, so a rebuild would be reviewed like new construction: under the draft, that means the 100-foot buffer and setback, with the draft’s flexibility tools. On Nov 18 the City’s consultant and staff said a home lost to fire or flood could be rebuilt; the six-month limit was not mentioned. The draft does not change it, although at the Sept 14 Planning Commission hearing residents asked about rebuilding after a fire and a commissioner proposed adding language for grandfathered properties.",
+        "a": "Yes, if you apply within six months. Both versions keep the rule that the permit application to rebuild a damaged structure must be made within six months of the damage, and the rebuild may not be expanded or used for something new. Staff’s alternative makes that rule “Subject to section 20.02.095 of this code.” That section is not in the Dec 16 packet; the City’s agenda report describes “extensions of the 6-month permit application requirements for rebuilds,” but the ordinance does not say what they are. City code 20.212 sets the same six-month window, and under it reconstruction costing more than 25% of replacement value also needs a conditional-use permit. Under existing code, miss the window and the structure loses its grandfathered status, so a rebuild would be reviewed like new construction. On Nov 18 the City’s consultant and staff said a home lost to fire or flood could be rebuilt; the six-month limit was not mentioned.",
         "basis": "code"
       },
       {
@@ -33,7 +33,7 @@
       },
       {
         "q": "Can I subdivide or build on a vacant lot with a creek?",
-        "a": "Only the land outside the 100-foot buffer plus the 15-foot setback counts: 115 feet from the high-water mark before a wall can go up. On a 9,600 sq ft lot (about 100 by 100 feet), a creek along one edge can leave no buildable area. The outs are buffer averaging (narrowest point at least 75 feet), a ruling that part of the buffer is cut off by existing pavement or buildings, or a reasonable-use exception, which the draft defines as applying only where the code 'would deny all reasonable use of the property.'",
+        "a": "Only the land outside the 100 feet plus the building setback counts: 115 feet from the high-water mark in the original version (15-foot setback), 105 feet in staff’s alternative (5-foot setback). On a 9,600 sq ft lot (about 100 by 100 feet), a creek along one edge can leave no buildable area. The outs are averaging (narrowest point at least 75 feet); land across a street or alley, which staff’s alternative leaves out, or a director’s ruling that part of the buffer is cut off by existing pavement or buildings; or a reasonable-use exception, which applies where the code “would deny all reasonable use of the property” (staff’s alternative adds “significant undue economic impact”).",
         "basis": "draft"
       },
       {
@@ -49,13 +49,13 @@
       {
         "q": "The creek is on my neighbor’s lot. Does it affect me?",
         "basis": "draft",
-        "a": "It can. The draft measures the buffer outward from the stream’s ordinary high water mark, or the top of bank where that mark cannot be found, not from property lines. So a creek on a neighbor’s lot can put part of your lot inside the 100-foot band and the 15-foot setback beyond it. This map draws the band the same way. Only a field survey sets the real line."
+        "a": "It can. The draft measures the buffer outward from the stream’s ordinary high water mark, or the top of bank where that mark cannot be found, not from property lines. So a creek on a neighbor’s lot can put part of your lot inside the 100-foot band and the building setback beyond it (15 feet in the original version, 5 in staff’s alternative). This map draws the band the same way. Only a field survey sets the real line."
       }
     ]
   },
   "near": {
     "headline": "This point is just outside the 100-foot band as mapped.",
-    "summary": "You are within 50 feet of the band's edge. The band on this map is measured from the stream centerline; the ordinance measures from the ordinary high water mark, top of bank, or channel migration zone, whichever is greater, and adds a 15-foot building setback beyond the buffer. Your property may still be affected.",
+    "summary": "You are within 50 feet of the band's edge. The band on this map is measured from the stream centerline; the ordinance measures from the ordinary high water mark, top of bank, or channel migration zone, whichever is greater, and adds a building setback beyond it: 15 feet in the original version, 5 feet in staff’s alternative. Your property may still be affected.",
     "items": [
       {
         "q": "Why might I still be affected?",
@@ -63,14 +63,14 @@
         "basis": "draft"
       },
       {
-        "q": "What is the 15-foot setback?",
-        "a": "The draft requires buildings to sit 15 feet back from the buffer edge, up from 5 feet today; the director can reduce it to 5 feet with a critical-areas report. Landscaping, uncovered decks, roof overhangs up to 24 inches, walkways, patios, and rain gardens are allowed in that setback; buildings are not.",
+        "q": "What is the building setback?",
+        "a": "Buildings must sit back from the buffer edge. The original version raises that setback from 5 feet today to 15, reducible to 5 with a critical-areas report; staff’s alternative keeps 5 feet. Landscaping, uncovered decks, roof overhangs up to 24 inches, walkways, patios, and rain gardens are allowed in that setback; buildings are not.",
         "basis": "draft"
       },
       {
         "q": "The creek is on my neighbor’s lot. Does it affect me?",
         "basis": "draft",
-        "a": "It can. The draft measures the buffer outward from the stream’s ordinary high water mark, or the top of bank where that mark cannot be found, not from property lines. So a creek on a neighbor’s lot can put part of your lot inside the 100-foot band and the 15-foot setback beyond it. This map draws the band the same way. Only a field survey sets the real line."
+        "a": "It can. The draft measures the buffer outward from the stream’s ordinary high water mark, or the top of bank where that mark cannot be found, not from property lines. So a creek on a neighbor’s lot can put part of your lot inside the 100-foot band and the building setback beyond it (15 feet in the original version, 5 in staff’s alternative). This map draws the band the same way. Only a field survey sets the real line."
       }
     ]
   },
@@ -157,7 +157,7 @@
         "basis": "draft"
       },
       {
-        "text": "Buildable area shrinks to what lies outside 100 ft plus the 15-ft building setback beyond the band edge.",
+        "text": "Buildable area shrinks to what lies outside 100 ft plus the building setback beyond the band edge (15 ft in the original version, 5 ft in staff’s alternative).",
         "basis": "draft"
       },
       {
@@ -175,11 +175,11 @@
     ]
   },
   "ask": {
-    "headline": "Tell the City Council: honor the Planning Commission's 7-0 vote and get the local science before drawing the line.",
-    "body": "Council heard from residents on Oct 14 and again on Nov 18, 2026 and has not voted. Staff said a revised ordinance will likely come back at the Wed Dec 16 meeting. Email CityClerk@wallawallawa.gov (cc citycouncil@wallawallawa.gov) with what you hope it includes. On Sept 14 the City's own Planning Commission voted 7-0 to send this draft back for science matching local conditions; the draft in the Nov 18 packet still has the flat 100 feet. Ask Council to honor that recommendation: tiered buffers that match each creek's real condition (as the County's own buffer map does), a parcel and housing-capacity analysis first, and existing homes protected in writing.",
+    "headline": "Before Council votes Dec 16: ask for widths that fit each creek, rebuild protection without a clock, and a letter to every owner.",
+    "body": "Two versions of the creek ordinance are on the Wed Dec 16 Council agenda, and both keep 100 feet. Staff recommends the alternative, which leaves out land across a street or alley and keeps the 5-foot building setback. Email CityClerk@wallawallawa.gov (cc citycouncil@wallawallawa.gov) before Dec 16. On Sept 14 the City’s own Planning Commission voted 7-0 to send the draft back for science matching local conditions. Ask Council to set widths creek by creek with written findings, put rebuild protection in the ordinance without a six-month clock, and tell every affected owner by mail.",
     "email_to": "CityClerk@wallawallawa.gov",
-    "email_subject": "Critical Areas Ordinance (creek buffers): what I hope the revised ordinance includes",
-    "email_body": "Dear Mayor and Councilmembers,\n\nMy name is [NAME] and I live at [ADDRESS]. Thank you for listening at the Oct 14 hearing and again on Nov 18, and for taking the time to get the Critical Areas Ordinance right.\n\nThe proposed 100-foot buffer (up from 35 feet, or 50 on Yellowhawk), plus the new 15-foot building setback, [touches my property / affects my neighborhood / affects the city I live in].\n\nOn Sept 14 your Planning Commission voted 7-0 to recommend that staff revise this draft using science matching local conditions. The draft in your Nov 18 packet still proposes a flat 100 feet on every creek. No state law sets that number; the Department of Fish and Wildlife's own letter on this draft says 'a site evaluation would be best.' Walla Walla County's own August 2026 buffer map is tiered at 35, 50, 75 and 100 feet. The City's consultant says the regulated area goes from 269 to 757 acres, and no parcel count or housing-capacity analysis has been published.\n\nAs you weigh the revised ordinance, please: (1) do not adopt Table 6 or the 15-foot setback as drafted; (2) honor the 7-0 recommendation and direct staff to return with tiered buffers that reflect each creek's condition and fish use, with a locally scoped science review and written findings under WAC 365-195-915(1)(c); (3) publish a parcel-level and housing-capacity analysis first; and (4) protect existing homes in writing, including repairs, additions and ADUs on the side away from the creek, and rebuilding after fire without losing grandfathered status in six months.\n\nThank you,\n[NAME]\n[ADDRESS]"
+    "email_subject": "Critical Areas Ordinance (creek buffers): my comments before the Dec 16 vote",
+    "email_body": "Dear Mayor and Councilmembers,\n\nMy name is [NAME] and I live at [ADDRESS]. Thank you for listening on Oct 14 and Nov 18, and thank you to staff for the changes in the alternative ordinance: leaving out land across a street or alley, keeping the 5-foot building setback, and saying that lawful uses are not nonconforming.\n\nBoth versions on your Dec 16 agenda set a 100-foot zone on every creek except Mill Creek, up from 35 feet (50 on Yellowhawk). That [touches my property / affects my neighborhood / affects the city I live in].\n\nBefore you adopt either version, please:\n(1) set widths creek by creek, with written findings that match local conditions, as your Planning Commission recommended 7-0 on Sept 14;\n(2) put the rebuild protection in the ordinance itself, without a six-month clock;\n(3) tell every affected owner by mail, and publish the count of lots affected.\n\nThank you,\n[NAME]\n[ADDRESS]"
   },
   "about_data": {
     "streams_source": "City of Walla Walla GIS, \"WW_Streams_Riparian_Buffer\" public map service (visible stream centerlines and the City's 100-ft buffer polygon), published Oct 6, 2026; parcels from Walla Walla County GIS Tax_Parcels (data dated Sept 28, 2026)",
@@ -250,6 +250,22 @@
     {
       "label": "Critical Areas code amendments in context of Chapter 21.04, dated Nov 9, 2026 (Nov 18 packet)",
       "url": "https://agendas.ci.walla-walla.wa.us/docs/2026/ccreg/20261118_4787/6071_20261109_Critical_Areas_Code_Amendments_in_context_FINAL_for_CC.pdf"
+    },
+    {
+      "label": "Dec 16, 2026 City Council agenda report, item 6C (Ordinance 2026-34: two versions; staff recommends the alternative)",
+      "url": "https://agendas.ci.walla-walla.wa.us/agenda_publish.cfm?id=&mt=ALL&get_month=12&get_year=2026&dsp=agm&seq=6132&rev=0&ag=4788&ln=49868"
+    },
+    {
+      "label": "Ordinance 2026-34, staff’s alternative version (Dec 16 packet)",
+      "url": "https://agendas.ci.walla-walla.wa.us/docs/2026/ccreg/20261216_4789/6132_Ord_2026-34_staff_alt.pdf"
+    },
+    {
+      "label": "Ordinance 2026-34, original version (Dec 16 packet)",
+      "url": "https://agendas.ci.walla-walla.wa.us/docs/2026/ccreg/20261216_4789/6132_Ord_2026-34_facet.pdf"
+    },
+    {
+      "label": "Dec 14, 2026 Council work session agenda, item 2B (alternative critical areas code amendments)",
+      "url": "https://agendas.ci.walla-walla.wa.us/agenda_publish.cfm?id=&mt=ALL&get_month=12&get_year=2026&dsp=ag&seq=4812"
     }
   ]
 }

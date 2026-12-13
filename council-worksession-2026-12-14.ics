@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CreekChecker//Walla Walla//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:STANDARD
+DTSTART:20261101T020000
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:council-worksession-2026-12-14-cao@creekchecker.com
+SEQUENCE:0
+DTSTAMP:20261212T200000Z
+DTSTART;TZID=America/Los_Angeles:20261214T160000
+DTEND;TZID=America/Los_Angeles:20261214T170000
+SUMMARY:Walla Walla City Council work session: alternative creek-buffer ord
+ inance
+LOCATION:Zoom: https://us02web.zoom.us/j/85034381556
+DESCRIPTION:Council work session item 2B: “Consideration of Alternative C
+ ritical Areas Ordinance Code Amendments.” The agenda lists no public com
+ ment item.\nZoom: https://us02web.zoom.us/j/85034381556 (meeting ID 850 34
+ 38 1556\; phone 253-215-8782)\nAgenda: https://agendas.ci.walla-walla.wa.u
+ s/agenda_publish.cfm?id=&mt=ALL&get_month=12&get_year=2026&dsp=ag&seq=4812
+ \nCheck your lot: https://creekchecker.com
+URL:https://creekchecker.com/#whats-next
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Council work session at 4 pm: alternative creek-buffer ordinanc
+ e
+END:VALARM
+END:VEVENT
+END:VCALENDAR

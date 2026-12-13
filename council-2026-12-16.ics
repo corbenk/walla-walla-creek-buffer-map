@@ -14,24 +14,27 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:council-2026-12-16-cao@creekchecker.com
-DTSTAMP:20261123T010000Z
+SEQUENCE:1
+DTSTAMP:20261212T200000Z
 DTSTART;TZID=America/Los_Angeles:20261216T183000
 DTEND;TZID=America/Los_Angeles:20261216T210000
-SUMMARY:Walla Walla City Council: revised creek-buffer ordinance likely
+SUMMARY:Walla Walla City Council: creek-buffer ordinance\, two versions
 LOCATION:Walla Walla City Hall\, 15 N 3rd Ave\, Walla Walla\, WA
-DESCRIPTION:On Nov 18 City staff said a revised Critical Areas Ordinance (p
- roposed 100-ft creek buffer) will likely come back to the City Council at 
- this meeting. It is not on a posted agenda yet. Check the agenda when it p
- osts: https://agendas.ci.walla-walla.wa.us\nWatch or join: https://www.wal
- lawallawa.gov/government/city-council\nWritten comments: CityClerk@wallawa
- llawa.gov (cc citycouncil@wallawallawa.gov)\nCheck your lot: https://creek
- checker.com
+DESCRIPTION:Council is to consider adopting one of two versions of Ordinanc
+ e 2026-34 (Critical Areas\, creek buffers)\, agenda item 6C. Staff recomme
+ nds the alternative. General public comment is agenda item 4.\nAgenda: htt
+ ps://agendas.ci.walla-walla.wa.us/agenda_publish.cfm?id=&mt=ALL&get_month=
+ 12&get_year=2026&dsp=agm&seq=6132&rev=0&ag=4788&ln=49868\nZoom: https://us
+ 02web.zoom.us/j/84994552793 (meeting ID 849 9455 2793\; phone 253-215-8782
+ )\nWatch or join: https://www.wallawallawa.gov/government/city-council\nWr
+ itten comments: CityClerk@wallawallawa.gov (cc citycouncil@wallawallawa.go
+ v)\nCheck your lot: https://creekchecker.com
 URL:https://creekchecker.com/#whats-next
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
-DESCRIPTION:City Council tomorrow 6:30 pm: revised creek-buffer ordinance l
- ikely
+DESCRIPTION:City Council tomorrow 6:30 pm: creek-buffer ordinance\, two ver
+ sions
 END:VALARM
 END:VEVENT
 END:VCALENDAR
