@@ -1676,3 +1676,26 @@ html {overflow-x:clip}   /* belt and braces: nothing may open a sideways scroll 
 /* END SITE PAGES */
 /* 2026-11-02 SEO: next-steps guide titles are h2 (one h1 per page) but keep the h1 size; the later .community-page h2 rules would shrink them. */
 .community-page .next-steps-layout h2.guide-title {font-size:clamp(38px,4.2vw,54px);line-height:1.08;margin:8px 0 20px}
+
+/* BEGIN SIX TABS + CONSULTANT COST (2026-12-15) */
+/* six tabs since 2026-12-15 (… · Get involved · Consultant cost); overrides the five-column rules above */
+.tabs{grid-template-columns:.5fr 1.1fr .95fr .9fr .95fr 1.05fr}
+.landing .site-head .tabs{max-width:780px;grid-template-columns:.5fr 1.1fr .95fr .9fr .95fr 1.05fr}
+.document-header .tabs{flex:0 1 660px}
+@media(max-width:720px){.tabs,.landing .site-head .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.tabs a{min-height:40px}}
+.pay-wrap{overflow-x:auto;border:1px solid var(--line-strong);border-radius:8px;background:var(--panel);max-width:760px}
+.pay{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums}
+.pay th,.pay td{padding:10px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.pay thead th{font:600 13px/1.2 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pay .n{text-align:right;white-space:nowrap}
+.pay tfoot td{font-weight:700;border-bottom:0;border-top:2px solid var(--line-strong)}
+.pay-notes{max-width:68ch;padding-left:20px;margin:0}
+.pay-notes li{margin:10px 0;font-size:17px;line-height:1.55}
+.pay-quotes{list-style:none;padding:0;margin:0;max-width:68ch}
+.pay-quotes li{margin:0 0 18px;padding-left:16px;border-left:3px solid var(--creek)}
+.pay-quotes q{font-size:19px;line-height:1.45;quotes:"“" "”"}
+.pay-quotes span{display:block;font-size:14.5px;color:var(--muted);margin-top:4px}
+.ca-stats.pay-stats li:nth-child(3) b{color:var(--creek)}
+.ca .source-list li,.pay-notes li{overflow-wrap:anywhere}
+@media(max-width:720px){.pay th,.pay td{padding:9px 10px;font-size:15px}}
+/* END SIX TABS + CONSULTANT COST */
