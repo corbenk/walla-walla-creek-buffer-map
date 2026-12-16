@@ -1698,5 +1698,6 @@ html {overflow-x:clip}   /* belt and braces: nothing may open a sideways scroll 
 .ca-stats.pay-stats li:nth-child(3) b{color:var(--creek)}
 .ca-stats.pay-stats b{font-size:38px}
 .ca .source-list li,.pay-notes li{overflow-wrap:anywhere}
+.pay-fig{margin:0 0 22px;max-width:680px}.pay-chart{width:100%;height:auto;display:block;background:var(--panel);border:1px solid var(--line-strong);border-radius:8px}.pay-chart .ax{font:400 10px var(--body);fill:var(--muted)}.pay-chart .yr{font-weight:600}.pay-chart .vl{font:600 9.5px var(--body);fill:var(--ink)}.pay-chart .pk{font-size:11.5px}.pay-chart .an{font:400 9.5px var(--body);fill:var(--muted)}.pay-fig figcaption{font-size:14px;color:var(--muted);margin-top:8px}.pay-details{max-width:760px;margin-top:18px}.pay-details summary{cursor:pointer;font-weight:600;margin-bottom:10px}
 @media(max-width:720px){.pay th,.pay td{padding:9px 10px;font-size:15px}}
 /* END SIX TABS + CONSULTANT COST */
