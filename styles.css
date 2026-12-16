@@ -1696,6 +1696,7 @@ html {overflow-x:clip}   /* belt and braces: nothing may open a sideways scroll 
 .pay-quotes q{font-size:19px;line-height:1.45;quotes:"“" "”"}
 .pay-quotes span{display:block;font-size:14.5px;color:var(--muted);margin-top:4px}
 .ca-stats.pay-stats li:nth-child(3) b{color:var(--creek)}
+.ca-stats.pay-stats b{font-size:38px}
 .ca .source-list li,.pay-notes li{overflow-wrap:anywhere}
 @media(max-width:720px){.pay th,.pay td{padding:9px 10px;font-size:15px}}
 /* END SIX TABS + CONSULTANT COST */
