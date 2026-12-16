@@ -1,5 +1,5 @@
 {
- "version": "2026-12-12.1",
+ "version": "2026-12-15.1",
  "schedule_source": {
   "label": "RCW 36.70A.130(5)",
   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=36.70A.130",
@@ -282,7 +282,7 @@
    "status": "hearing",
    "summary": "Adopted May 14, 2025. In Feb 2026 the state Growth Management Hearings Board sent the stream buffers back for revision by Dec 17, 2026; the County’s draft response widens them. The Planning Commission held its hearing Oct 27, 2026 and sent the draft to the County Council without a recommendation.",
    "riparian": "Proposed fish-bearing 200 ft (180 ft for some urban projects), non-fish 100 ft (now 150 / 50 ft)",
-   "next": "County Council hearing Dec 2, 2026, 10:30 am",
+   "next": "",
    "links": [
     {
      "label": "County update page",
@@ -326,9 +326,9 @@
     "F-168",
     "F-188",
     "research/16-statewide-recheck-2026-10-26.md",
-    "F-205"
+    "F-205",
+    "F-446"
    ],
-   "next_date": "2026-12-02",
    "contact": {
     "label": "Snohomish County Council",
     "url": "https://www.snohomishcountywa.gov/172/County-Council"
@@ -336,28 +336,29 @@
   },
   "Clallam": {
    "group": "b",
-   "status": "draft",
-   "summary": "Critical areas update underway, separate from the 20-year plan update. The Planning Commission is reviewing a draft section by section; its Nov 18, 2026 version proposes stream buffers of 150 ft for fish-bearing and 100 ft for non-fish streams.",
+   "status": "hearing",
+   "summary": "Critical areas update underway, separate from the 20-year plan update. The Planning Commission reviewed the draft section by section and has set a public hearing for Feb 3, 2027. Its Nov 18, 2026 version of the draft proposes stream buffers of 150 ft for fish-bearing and 100 ft for non-fish streams.",
    "riparian": "Proposed (Nov 18, 2026 Planning Commission draft): fish-bearing 150 ft, Np and Ns 100 ft, less where a landowner shows the site’s tree height is lower; now 60–150 ft on fish-bearing streams (by stream type and project size) and 50 ft on non-fish streams (shorelines under separate rules)",
-   "next": "Planning Commission review of the draft was on its Nov 18, 2026 agenda (minutes not yet posted); next regular meeting Dec 2, 2026 (agenda not yet posted)",
+   "next": "Planning Commission public hearing Feb 3, 2027, 6 pm, Courthouse Room 160, Port Angeles (written comments accepted before or at the hearing)",
    "links": [
     {
      "label": "County critical areas page",
      "url": "https://clallamcountywa.gov/802/Critical-Areas"
     },
     {
-     "label": "Nov 18, 2026 draft code",
+     "label": "Draft code (Feb 3, 2027 hearing version)",
      "url": "https://clallamcountywa.gov/DocumentCenter/View/30313/Draft-Critical-Areas-2712-11-18-2026"
     }
    ],
    "places": [],
-   "checked": "2026-11-22",
+   "checked": "2026-12-15",
    "sources": [
     "F-168",
     "F-189",
-    "research/16-statewide-recheck-2026-10-26.md"
+    "research/16-statewide-recheck-2026-10-26.md",
+    "F-447"
    ],
-   "next_date": "2026-12-02",
+   "next_date": "2027-02-03",
    "contact": {
     "label": "Clallam County Commissioners",
     "url": "https://www.clallamcountywa.gov/186/Board-of-County-Commissioners"
@@ -504,39 +505,39 @@
   },
   "Mason": {
    "group": "b",
-   "status": "draft",
-   "summary": "Critical areas update (the County’s Resource Ordinance) follows the 20-year plan adopted in December 2025. The draft widens fish-bearing and seasonal-stream buffers; the Planning Advisory Commission recommended approval after its Aug 31, 2026 hearing.",
-   "riparian": "Proposed: fish-bearing 185 ft (now 150), Np 100 ft, Ns 100 ft (now 75), plus a 15-ft building setback; a site tree-height study may set the fish-bearing width, never under 100 ft (shorelines under separate rules)",
-   "next": "County commissioners’ public hearing was set for Nov 10, 2026, 9:15 am; the outcome is not posted yet",
+   "status": "adopted",
+   "summary": "Adopted Nov 10, 2026 (Ordinance 2026-057): the commissioners adopted the updated Resource Ordinance, the County’s critical areas rules, after the 20-year plan adopted in December 2025. A letter telling the state the periodic update is complete was on the commissioners’ Dec 15, 2026 agenda.",
+   "riparian": "Draft of Aug 31, 2026: fish-bearing 185 ft (previous code 150), Np 100 ft, Ns 100 ft (previous code 75), plus a 15-ft building setback; a site tree-height study may set the fish-bearing width, never under 100 ft (shorelines under separate rules). Adopted text not yet checked",
+   "next": "",
    "links": [
     {
-     "label": "County update meetings page",
-     "url": "https://masoncountywa.gov/departments/community_development/planning/comprehensive_plan_update/meeting_information.php"
+     "label": "Dec 15, 2026 commissioners’ agenda",
+     "url": "https://cms2.revize.com/revize/masonwa/Documents/Government/County%20Commissioners/Agendas/2026-12-15%20Regular%20Agenda%20Amended%203.pdf"
     },
     {
-     "label": "Draft Resource Ordinance (Aug 31, 2026 hearing draft)",
-     "url": "https://masoncountywa.gov/Documents/Departments/Community%20Development/Planning/Comprehensive%20Plan%20Update/Meeting%20Information/08312026/08312026-draft-chapter-8-52-mc-ro.pdf"
+     "label": "Dec 15 packet (draft Nov 10 minutes)",
+     "url": "https://cms2.revize.com/revize/masonwa/Documents/Government/County%20Commissioners/Agendas/2026-12-15%20Regular%20Packet_Redacted%20Amended%203.pdf"
     }
    ],
    "places": [],
-   "checked": "2026-11-22",
+   "checked": "2026-12-15",
    "sources": [
     "F-168",
     "F-193",
-    "research/16-statewide-recheck-2026-10-26.md"
+    "research/16-statewide-recheck-2026-10-26.md",
+    "F-448"
    ],
    "contact": {
     "label": "Mason County Commissioners",
     "url": "https://masoncountywa.gov/government/county_commissioners/index.php"
-   },
-   "next_date": "2026-12-13"
+   }
   },
   "San Juan": {
    "group": "b",
    "status": "draft",
-   "summary": "Critical areas update underway, separate from the 20-year plan adopted Dec 9, 2025; the current rules date to 2013. The current draft replaces slope-based water quality buffers with fixed stream buffers. The Planning Commission’s joint public hearing with the state Department of Ecology opened Oct 16, 2026 and was continued to Nov 20; a third draft then goes to the Planning Commission in January 2027, before any Council hearing.",
+   "summary": "Critical areas update underway, separate from the 20-year plan adopted Dec 9, 2025; the current rules date to 2013. The current draft replaces slope-based water quality buffers with fixed stream buffers. The Planning Commission’s joint public hearing with the state Department of Ecology opened Oct 16, 2026 and closed public testimony Nov 20. The Planning Commission will deliberate on a third draft Jan 15, 2027, before any Council hearing.",
    "riparian": "Proposed: fish-bearing 180 ft, Np 100 ft, Ns 100 ft (now: fish-bearing 50–150 ft water quality buffer by slope and land use, plus a 110-ft tree protection zone; Np 50 ft and Ns 30 ft tree protection zones)",
-   "next": "Planning Commission review of a third draft in January 2027 (tentative); Council hearings after its recommendation",
+   "next": "Planning Commission deliberation on the third draft Jan 15, 2027; Council review and hearing to be scheduled after that",
    "links": [
     {
      "label": "County CAO page",
@@ -548,13 +549,14 @@
     }
    ],
    "places": [],
-   "checked": "2026-11-22",
+   "checked": "2026-12-15",
    "sources": [
     "F-168",
     "F-194",
-    "research/16-statewide-recheck-2026-10-26.md"
+    "research/16-statewide-recheck-2026-10-26.md",
+    "F-449"
    ],
-   "next_date": "2027-01-31",
+   "next_date": "2027-01-15",
    "contact": {
     "label": "San Juan County Council",
     "url": "https://www.sanjuancountywa.gov/341/County-Council"
@@ -563,9 +565,9 @@
   "Skagit": {
    "group": "b",
    "status": "draft",
-   "summary": "Adopted Nov 25, 2025, separate from the 20-year plan. In July 2026 the state Growth Management Hearings Board sent the stream buffers back for revision by Jan 19, 2027; the County’s draft response adds tree-height riparian zones. The Planning Commission held its public hearing Nov 17, 2026.",
+   "summary": "Adopted Nov 25, 2025, separate from the 20-year plan. In July 2026 the state Growth Management Hearings Board sent the stream buffers back for revision by Jan 19, 2027; the County’s draft response adds tree-height riparian zones. The Planning Commission held its public hearing Nov 17, 2026; its deliberations were scheduled for Dec 15, 2026 (outcome not yet posted).",
    "riparian": "Adopted 2025: fish-bearing 150 ft (was 100–150 ft by stream width), Np and Ns 100 ft (was 50). Proposed: these become baseline widths, and the protected buffer extends up to one tree height where that zone is densely vegetated",
-   "next": "Planning Commission deliberations Dec 15, 2026; commissioners’ work session Jan 4 and deliberations Jan 11, 2027",
+   "next": "Commissioners’ work session Jan 4, 2027, 1:30 pm; commissioners’ deliberations Jan 11, 2027, 1:30 pm",
    "links": [
     {
      "label": "County CAO amendments page",
@@ -577,11 +579,12 @@
     }
    ],
    "places": [],
-   "checked": "2026-11-22",
+   "checked": "2026-12-15",
    "sources": [
     "F-168",
     "F-195",
-    "research/16-statewide-recheck-2026-10-26.md"
+    "research/16-statewide-recheck-2026-10-26.md",
+    "F-450"
    ],
    "next_date": "2027-01-11",
    "contact": {
@@ -594,7 +597,7 @@
    "status": "hearing",
    "summary": "Critical areas update underway, separate from the 2045 plan adopted Dec 16, 2025. The public hearing draft, dated Nov 10, 2026, replaces stream-type widths with the state agency’s tree-height method.",
    "riparian": "Proposed: one 200-year site-potential tree height, at least 100 ft (now 100–250 ft by stream type)",
-   "next": "Planning Commission public hearings Dec 2, 2026 and Jan 6, 2027, 7 pm (comments to noon Jan 6)",
+   "next": "Planning Commission public hearing Jan 6, 2027, 7 pm, 3000 Pacific Ave SE (comments to noon Jan 6)",
    "links": [
     {
      "label": "County CAO page",
@@ -606,7 +609,7 @@
     }
    ],
    "places": [],
-   "checked": "2026-11-22",
+   "checked": "2026-12-15",
    "sources": [
     "F-161",
     "F-147",
@@ -614,7 +617,8 @@
     "research/15-statewide-largest-places.md",
     "F-168",
     "F-187",
-    "research/16-statewide-recheck-2026-10-26.md"
+    "research/16-statewide-recheck-2026-10-26.md",
+    "F-451"
    ],
    "next_date": "2027-01-06",
    "contact": {
@@ -625,9 +629,9 @@
   "Whatcom": {
    "group": "b",
    "status": "started",
-   "summary": "Critical areas update started, separate from the 20-year plan adopted July 28, 2026; the County last updated these rules in 2017. No draft is posted yet: the Planning Commission is holding workshops on riparian zones and plans a Dec 3, 2026 workshop and town hall on draft recommended amendments, with adoption planned before March 2, 2027.",
+   "summary": "Critical areas update started, separate from the 20-year plan adopted July 28, 2026; the County last updated these rules in 2017. No draft is posted yet: the Planning Commission is holding workshops on riparian zones and scheduled a Dec 3, 2026 workshop and town hall on draft recommended amendments, with adoption planned before March 2, 2027.",
    "riparian": "Current: fish-bearing 150 ft, Np and Ns 50 ft; Type S streams 200 ft",
-   "next": "Planning Commission town hall Dec 3, 2026; Planning Commission public hearing Jan 14, 2027 and County Council hearing Feb 23, 2027 (tentative)",
+   "next": "Planning Commission public hearing Jan 14, 2027 and County Council hearing Feb 23, 2027 (tentative)",
    "links": [
     {
      "label": "County update page",
@@ -643,7 +647,8 @@
    "sources": [
     "F-168",
     "F-196",
-    "research/16-statewide-recheck-2026-10-26.md"
+    "research/16-statewide-recheck-2026-10-26.md",
+    "F-452"
    ],
    "next_date": "2027-02-23",
    "contact": {
@@ -656,8 +661,7 @@
    "status": "draft",
    "summary": "Planning Commission hearing held Oct 6, 2026. Commissioners held their hearing Nov 3, 2026 on the final draft, which keeps the proposed 100-ft stream buffers, and set the item over to Dec 15, 2026 to address late comments.",
    "riparian": "Proposed 100 ft minimum on fish-bearing and non-fish streams (now 75 ft fish-bearing, 50 ft non-fish, or 100 ft where the stream has adjacent slopes of 10% or more; shorelines under separate rules)",
-   "next": "Commissioners take the item up again Dec 15, 2026",
-   "next_date": "2026-12-15",
+   "next": "",
    "links": [
     {
      "label": "County update page",
@@ -741,13 +745,14 @@
     "F-168",
     "F-173",
     "research/16-statewide-recheck-2026-10-26.md",
-    "F-204"
+    "F-204",
+    "F-453"
    ]
   },
   "Chelan": {
    "group": "c",
    "status": "none_found",
-   "summary": "No critical areas amendments found in the County’s 2026 update; its current rules date to 2021. The commissioners continued their Nov 10, 2026 plan hearing to Nov 24 (three plan amendments, including the Malaga growth area); no critical areas item is on it.",
+   "summary": "No critical areas amendments found in the County’s 2026 update; its current rules date to 2021. The commissioners approved the plan update Dec 8, 2026 (Resolution 2026-95); the County’s update page lists no critical areas amendments with it.",
    "riparian": "",
    "next": "",
    "links": [
@@ -775,10 +780,11 @@
      ]
     }
    ],
-   "checked": "2026-11-22",
+   "checked": "2026-12-15",
    "sources": [
     "F-168",
-    "research/16-statewide-recheck-2026-10-26.md"
+    "research/16-statewide-recheck-2026-10-26.md",
+    "F-454"
    ]
   },
   "Cowlitz": {
@@ -821,20 +827,26 @@
     },
     {
      "name": "Longview",
-     "status": "started",
-     "summary": "Update underway; fish and wildlife buffers flagged for change; no draft posted.",
-     "riparian": "Current: 50 to 200 ft by stream type",
-     "next": "",
+     "status": "draft",
+     "summary": "Draft critical areas code posted with the draft plan. It replaces stream buffers with riparian management zones sized to the 200-year site-potential tree height, by stream type and site class.",
+     "riparian": "Proposed: fish-bearing 150–235 ft and Np 100–155 ft by site class, Ns 100 ft (25 ft on ephemeral channels); shorelines under separate rules. Now: fish-bearing 125–150 ft by stream width, Np 100 ft, Ns 50 ft (Type S 200 ft)",
+     "next": "City Council public hearings on adoption of the plan and the critical areas code Jan 28, 2027 (regular meeting)",
      "links": [
       {
-       "label": "City update page",
+       "label": "City update page (comment form)",
        "url": "https://www.mylongview.com/601/comprehensive-plan-update"
+      },
+      {
+       "label": "Draft LMC 17.10 (strikeout)",
+       "url": "https://www.mylongview.com/DocumentCenter/View/6267"
       }
      ],
-     "checked": "2026-11-22",
+     "checked": "2026-12-15",
      "facts": [
-      "F-168"
-     ]
+      "F-168",
+      "F-455"
+     ],
+     "next_date": "2027-01-28"
     }
    ],
    "checked": "2026-11-22",
@@ -864,7 +876,7 @@
     {
      "name": "East Wenatchee",
      "status": "draft",
-     "summary": "Draft critical area code amendments published July 11, 2026. Staff say they will be finished in this update; they are not part of the joint plan hearings (Planning Commissions Oct 28 and Nov 18; Council and County commissioners Dec 2, 2026).",
+     "summary": "Draft critical area code amendments published July 11, 2026. Staff say they will be finished in this update; they were not part of the joint plan hearings. The City’s plan update is adopted (Resolution 2026-43, expected to take effect Feb 12, 2027).",
      "riparian": "Sand Canyon 75 ft plus a 15-ft setback (unchanged in the draft)",
      "next": "No hearing date posted for the critical areas amendments",
      "next_date": "",
@@ -878,10 +890,11 @@
        "url": "https://www.eastwenatcheewa.gov/CivicAlerts.aspx?AID=203"
       }
      ],
-     "checked": "2026-11-22",
+     "checked": "2026-12-15",
      "facts": [
       "F-168",
-      "F-179"
+      "F-179",
+      "F-456"
      ]
     }
    ],
@@ -914,7 +927,7 @@
      "status": "draft",
      "summary": "Critical areas update (file CA2025-005). The Planning Commission held its hearing Oct 29, 2026 and recommended approval. The draft sets no stream buffers of its own: the city says all its riparian areas are shorelines under separate rules. The state fish and wildlife agency recommended at least 100 ft and said it and the city would review two possible streams outside shoreline areas.",
      "riparian": "None in the critical areas code; the city says all its riparian areas are shorelines under separate rules",
-     "next": "Council adoption not yet scheduled; the item was not on the Nov 16 or Nov 23, 2026 agendas",
+     "next": "",
      "links": [
       {
        "label": "Planning Commission meeting and packet (Oct 29, 2026)",
@@ -928,9 +941,9 @@
      "checked": "2026-11-22",
      "facts": [
       "F-168",
-      "F-176"
-     ],
-     "next_date": "2026-12-13"
+      "F-176",
+      "F-457"
+     ]
     }
    ],
    "checked": "2026-11-22",
@@ -1001,7 +1014,7 @@
      "status": "draft",
      "summary": "Plans to adopt the County’s critical areas rules by reference. The city Planning Commission held its hearing Nov 9, 2026 (outcome not yet posted), and the City has begun an added legal review before Council action. We found no record that the one-year extension the Commission voted on Oct 12 to request has been granted.",
      "riparian": "Same as the County draft",
-     "next": "Planning Commission Dec 7; Council Dec 17, 2026 (tentative)",
+     "next": "Council Dec 17, 2026 (tentative)",
      "links": [
       {
        "label": "Hearing notice",
@@ -1015,7 +1028,8 @@
      "checked": "2026-11-22",
      "facts": [
       "F-168",
-      "F-181"
+      "F-181",
+      "F-458"
      ],
      "next_date": "2026-12-17"
     }
@@ -1071,31 +1085,31 @@
     {
      "name": "Spokane Valley",
      "status": "draft",
-     "summary": "Draft code (Sept 18, 2026; revised Nov 10) sets creek-by-creek widths, with an option to use the state tree-height tool where it gives a smaller width. The Planning Commission voted Oct 22, 2026 to recommend approval with some changes. The Council was briefed on the recommendation Nov 17, 2026.",
-     "riparian": "Chester Creek 115 ft, Saltese Creek 125 ft, 100 ft default (now 150 / 50 / 30 ft)",
-     "next": "Council hearing and first reading Dec 1; adoption vote Dec 15, 2026 (tentative)",
+     "summary": "Draft code (Sept 18, 2026; revised Nov 10 and Dec 8) sets creek-by-creek widths, with an option to use the state tree-height tool where it gives a smaller width. The Planning Commission voted Oct 22, 2026 to recommend approval with some changes. The Council held its hearing and first reading of Ordinance 26-013 Dec 1, 2026. Second reading was on the Council’s Dec 15, 2026 agenda; result not yet posted.",
+     "riparian": "Dec 8, 2026 draft: Chester Creek 140 ft, Saltese Creek 150 ft, 100 ft default (now 150 / 50 / 30 ft)",
+     "next": "",
      "links": [
       {
        "label": "Plan and draft code",
        "url": "https://www.spokanevalleywa.gov/278/Comprehensive-Plan"
       },
       {
-       "label": "Draft code (Nov 10, 2026)",
+       "label": "Draft code, strikeout (Dec 8, 2026)",
        "url": "https://www.spokanevalleywa.gov/DocumentCenter/View/5304"
       },
       {
-       "label": "Hearing notice",
-       "url": "https://www.spokanevalleywa.gov/CivicAlerts.aspx?AID=808"
+       "label": "Dec 15 Council agenda",
+       "url": "https://spokanevalley.granicus.com/AgendaViewer.php?view_id=3&event_id=1686"
       }
      ],
-     "checked": "2026-11-22",
+     "checked": "2026-12-15",
      "facts": [
       "F-164",
       "F-146",
       "F-168",
-      "F-182"
+      "F-182",
+      "F-459"
      ],
-     "next_date": "2026-12-15",
      "contact": {
       "label": "Spokane Valley City Council",
       "url": "https://www.spokanevalleywa.gov/193/City-Council"
@@ -1165,9 +1179,9 @@
     {
      "name": "College Place",
      "status": "hearing",
-     "summary": "The city’s draft code would adopt the County’s critical areas code by reference. The Planning Commission held its hearing Nov 17, 2026 and is scheduled to make its recommendation Dec 15. A full critical areas review, including stream buffer options, is expected by Dec 31, 2027.",
+     "summary": "The city’s draft code would adopt the County’s critical areas code by reference. The Planning Commission held its hearing Nov 17, 2026, and its recommendation was scheduled for Dec 15 (outcome not yet posted). A full critical areas review, including stream buffer options, is expected by Dec 31, 2027.",
      "riparian": "Would use the County’s creek buffers (now 35–100 ft by named reach)",
-     "next": "Planning Commission recommendation Dec 15, 2026; Council hearing Jan 12, 2027; adoption Jan 26, 2027 (city schedule, subject to change)",
+     "next": "Council hearing Jan 12, 2027; adoption Jan 26, 2027 (city schedule, subject to change)",
      "links": [
       {
        "label": "City update page",
@@ -1178,38 +1192,39 @@
        "url": "https://collegeplacewa.portal.civicclerk.com/event/175"
       }
      ],
-     "checked": "2026-11-22",
+     "checked": "2026-12-15",
      "next_date": "2027-01-26",
      "facts": [
       "F-168",
-      "F-170"
+      "F-170",
+      "F-460"
      ]
     },
     {
      "name": "Waitsburg",
-     "status": "draft",
-     "summary": "The Planning Commission held its hearing Nov 13, 2026, and an ordinance adopting the updated plan and code was on the Council’s Nov 18 agenda (outcome not yet posted). The draft code keeps the existing creek buffers; the draft ordinance says the city’s critical areas and shoreline rules need no changes at this time.",
-     "riparian": "Critical areas code: Touchet River 25 ft, Coppei Creek 15 ft (draft keeps current). Inside the Touchet River’s shoreline area, the city’s state-approved shoreline program sets a standard 100-ft buffer, including on the part of Coppei Creek within that area",
-     "next": "Council adoption vote was on the Nov 18, 2026 agenda (outcome not yet posted)",
+     "status": "adopted",
+     "summary": "The Council passed Ordinance 2026-1106 on Nov 18, 2026, adopting the updated plan and development code. The ordinance says the city’s critical areas and shoreline rules need no changes at this time, so the creek buffer numbers stay as they are.",
+     "riparian": "Critical areas code: Touchet River 25 ft, Coppei Creek 15 ft (unchanged). Inside the Touchet River’s shoreline area, the city’s state-approved shoreline program sets a standard 100-ft buffer, including on the part of Coppei Creek within that area",
+     "next": "",
      "links": [
+      {
+       "label": "Ordinance 2026-1106",
+       "url": "https://www.cityofwaitsburg.com/s/1106.pdf"
+      },
       {
        "label": "City update documents",
        "url": "https://www.cityofwaitsburg.com/government-1"
-      },
-      {
-       "label": "Nov 18 Council agenda and packet",
-       "url": "https://www.cityofwaitsburg.com/s/1118-cc.pdf"
       },
       {
        "label": "Shoreline program (state-approved)",
        "url": "https://fortress.wa.gov/ecy/ezshare/SEA/FinalSMPs/WallaWallaCounty/Waitsburg/WaitsburgSMPJun2023.pdf"
       }
      ],
-     "checked": "2026-11-22",
+     "checked": "2026-12-15",
      "facts": [
-      "F-168"
-     ],
-     "next_date": "2026-12-13"
+      "F-168",
+      "F-461"
+     ]
     }
    ],
    "checked": "2026-11-22",
@@ -1242,8 +1257,7 @@
      "status": "none_found",
      "summary": "The city’s 2026 package does not include a critical areas update.",
      "riparian": "",
-     "next": "Council hearing moved to Dec 8, 2026",
-     "next_date": "2026-12-08",
+     "next": "",
      "links": [
       {
        "label": "City plan amendments",
@@ -1256,7 +1270,8 @@
      ],
      "checked": "2026-11-22",
      "facts": [
-      "F-168"
+      "F-168",
+      "F-462"
      ]
     }
    ],
@@ -1361,19 +1376,20 @@
    "status": "draft",
    "summary": "Draft plan and development code posted July 2026.",
    "riparian": "Draft table: shoreline 150 ft, fish-bearing 100 ft, non-fish 50 ft",
-   "next": "Hearings planned Jan–May 2027",
-   "next_date": "2027-05-31",
+   "next": "Public hearings planned Jan–May 2027; commissioners’ hearings May–June 2027 (County schedule)",
+   "next_date": "2027-06-30",
    "links": [
     {
      "label": "County update page",
-     "url": "https://www.ferry-county.com/departments/planning___building/comprehensive_plan_2037.php"
+     "url": "https://www.ferrycounty.gov/departments/planning___building/comprehensive_plan_2037.php"
     }
    ],
    "places": [],
-   "checked": "2026-11-22",
+   "checked": "2026-12-15",
    "sources": [
     "F-168",
-    "research/16-statewide-recheck-2026-10-26.md"
+    "research/16-statewide-recheck-2026-10-26.md",
+    "F-463"
    ]
   },
   "Garfield": {
@@ -1496,9 +1512,9 @@
   "Pacific": {
    "group": "d",
    "status": "hearing",
-   "summary": "Draft critical areas amendments (drafted as Ordinance No. 202) widen stream buffers. The Planning Commission will hold a workshop and public hearing Dec 3, 2026 and may make a recommendation to the commissioners.",
+   "summary": "Draft critical areas amendments (drafted as Ordinance No. 202) widen stream buffers. The Planning Commission’s Dec 3, 2026 hearing was continued to Jan 7, 2027; written comment on the drafts closed Dec 2.",
    "riparian": "Proposed fish-bearing 150 ft (from 130), non-fish 100 ft (from 50–65), tree-height option with a 100-ft floor",
-   "next": "Planning Commission workshop and public hearing Dec 3, 2026, 6 pm (written comments to 3 pm Dec 2)",
+   "next": "Planning Commission continued hearing Jan 7, 2027, 6 pm, South County Administrative Facility, Long Beach, and on Zoom",
    "links": [
     {
      "label": "Update site",
@@ -1514,13 +1530,14 @@
     }
    ],
    "places": [],
-   "checked": "2026-11-22",
+   "checked": "2026-12-15",
    "sources": [
     "F-168",
     "F-184",
-    "research/16-statewide-recheck-2026-10-26.md"
+    "research/16-statewide-recheck-2026-10-26.md",
+    "F-464"
    ],
-   "next_date": "2026-12-03"
+   "next_date": "2027-01-07"
   },
   "Pend Oreille": {
    "group": "d",
@@ -1546,8 +1563,8 @@
    "status": "draft",
    "summary": "A working draft critical areas code was posted for the Planning Commission’s Oct 22, 2026 meeting. It replaces stream-type widths with one 100-ft streamside zone outside shoreline areas. The meeting slides say staff will look further at the widths, including ways to lower the 100-ft minimum, and will review the state fish and wildlife agency’s analysis of 140-ft and 100-ft zones.",
    "riparian": "Proposed flat 100 ft on every stream outside shoreline areas (now 65–100 ft by stream type, slope and zoning)",
-   "next": "Public review draft planned March–April 2027 (tentative)",
-   "next_date": "2027-04-30",
+   "next": "Planning Commission meetings Jan 27, Feb 24 and Mar 31, 2027, 10 am, Colville (topics not listed)",
+   "next_date": "2027-01-27",
    "links": [
     {
      "label": "Update site",
@@ -1559,17 +1576,18 @@
     }
    ],
    "places": [],
-   "checked": "2026-11-22",
+   "checked": "2026-12-15",
    "sources": [
     "F-168",
     "F-183",
-    "research/16-statewide-recheck-2026-10-26.md"
+    "research/16-statewide-recheck-2026-10-26.md",
+    "F-465"
    ]
   },
   "Wahkiakum": {
    "group": "d",
    "status": "started",
-   "summary": "Draft plan review finished July 2026; no critical areas draft found.",
+   "summary": "The Planning Commission finished a first review of the draft plan in July 2026 and has been finalizing it element by element since October; no critical areas draft found. The update is due June 30, 2027.",
    "riparian": "",
    "next": "Hearings to be announced",
    "links": [
@@ -1579,10 +1597,11 @@
     }
    ],
    "places": [],
-   "checked": "2026-11-22",
+   "checked": "2026-12-15",
    "sources": [
     "F-168",
-    "research/16-statewide-recheck-2026-10-26.md"
+    "research/16-statewide-recheck-2026-10-26.md",
+    "F-466"
    ]
   },
   "Whitman": {
